@@ -1,0 +1,16 @@
+{
+  "name": "safeyatra-2.1-monorepo",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Monorepo for Safeyatra 2.1 Mobile App and Web Dashboard",
+  "scripts": {
+    "mobile": "pnpm --filter mobile-app start",
+    "web": "pnpm --filter web-dashboard dev"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

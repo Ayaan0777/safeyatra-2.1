@@ -1,0 +1,4 @@
+packages:
+  - packages/mobile-app
+  - packages/web-dashboard
+  - packages/shared-theme

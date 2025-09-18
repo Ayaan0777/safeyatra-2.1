@@ -1,0 +1,42 @@
+[
+  {
+    "id": "alert-01",
+    "type": "SOS",
+    "touristName": "Sunita Sharma",
+    "location": { "lat": 32.3643, "lng": 77.1592 },
+    "timestamp": "2025-09-18T14:15:22Z",
+    "details": "SOS button pressed. No additional message.",
+    "priority": "Critical",
+    "status": "New"
+  },
+  {
+    "id": "alert-02",
+    "type": "Anomaly",
+    "touristName": "Priya Patel",
+    "location": { "lat": 32.327, "lng": 77.1856 },
+    "timestamp": "2025-09-18T14:10:45Z",
+    "details": "AI detected significant deviation from planned itinerary in a low-network zone.",
+    "priority": "High",
+    "status": "New"
+  },
+  {
+    "id": "alert-03",
+    "type": "Geo-fence",
+    "touristName": "Amit Kumar",
+    "location": { "lat": 32.249, "lng": 77.173 },
+    "timestamp": "2025-09-18T13:58:10Z",
+    "details": "Entered a predicted high-risk hotspot (abnormal crowd density).",
+    "priority": "Medium",
+    "status": "Acknowledged"
+  },
+  {
+    "id": "alert-04",
+    "type": "System",
+    "touristName": "Rohan Desai",
+    "location": { "lat": 32.2746, "lng": 77.1915 },
+    "timestamp": "2025-09-18T13:45:00Z",
+    "details": "Lost signal for 15+ minutes in a known blackspot.",
+    "priority": "Medium",
+    "status": "Resolved"
+  }
+]

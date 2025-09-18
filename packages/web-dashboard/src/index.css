@@ -1,0 +1,8 @@
+/* packages/web-dashboard/src/index.css */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+.leaflet-container {
+  height: 100%;
+  width: 100%;
+}
